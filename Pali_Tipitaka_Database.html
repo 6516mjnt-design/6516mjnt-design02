@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パーリ仏典のデータベース</title>
+  <style>
+    body { font-family: sans-serif; line-height: 1.7; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+    h1 { border-bottom: 2px solid #333; padding-bottom: 10px; margin-bottom: 8px; }
+    .subtitle { color: #555; font-size: 0.95rem; margin-top: 0; margin-bottom: 20px; }
+    h2 { border-left: 5px solid #666; padding-left: 10px; margin-top: 40px; background: #f9f9f9; padding-top: 5px; padding-bottom: 5px; }
+    h3 { border-bottom: 1px solid #ccc; padding-bottom: 5px; margin-top: 25px; color: #444; }
+    h4 { margin-top: 15px; margin-bottom: 5px; color: #555; }
+    ul, ol { margin-bottom: 16px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 0.95rem; }
+    th, td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f0f0f0; }
+    .note { background: #f0f0f0; padding: 10px 15px; border-radius: 4px; font-size: 0.95rem; margin: 12px 0 20px; }
+    .toc { background: #f7f9fa; border: 1px solid #e1e4e8; border-radius: 6px; padding: 15px 20px; margin: 20px 0 30px; }
+    .toc-title { font-size: 1.2rem; font-weight: bold; margin-bottom: 10px; border-bottom: 1px solid #d1d5da; padding-bottom: 5px; }
+    .toc ul { list-style: disc; margin-bottom: 0; }
+    .toc a { color: #0366d6; text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+    a { color: #0366d6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; font-family: monospace; font-size: 0.9em; }
+    footer { margin-top: 40px; padding-top: 15px; border-top: 1px solid #ccc; text-align: right; font-size: 0.85rem; color: #666; }
+  </style>
+</head>
+<body>
+
+  <h1>パーリ仏典のデータベース</h1>
+  <p class="subtitle">第六結集版（ビルマ版）とPTS（パーリ聖典協会）版の特徴・比較およびSuttaCentralの番号体系解説</p>
+
+  <div class="note">
+    パーリ三蔵の主要なテキスト系統には、<strong>第六結集版（ビルマ版）</strong>と<strong>PTS（パーリ聖典協会）版</strong>があります。最大の違いは、「編纂した主体と目的（上座部仏教圏の伝統的な共同校訂か、西洋の近代文献学による単独・少人数校訂か）」にあり、それに伴って本文の精度、収録テキストの範囲、表記・参照番号に明確な違いがあります。
+  </div>
+
+  <nav class="toc">
+    <div class="toc-title">目次</div>
+    <ul>
+      <li><a href="#section1">1. 主要なパーリ三蔵データベース一覧</a></li>
+      <li><a href="#section2">2. 第六結集版とPTS版の具体的な4つの違い</a></li>
+      <li><a href="#section3">3. まとめ比較表</a></li>
+      <li><a href="#section4">4. SuttaCentral の番号体系の解説</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="section1">1. 主要なパーリ三蔵データベース一覧</h2>
+
+  <h3>1）第六結集版（ビルマ版：Chaṭṭha Saṅgāyana）</h3>
+  <ul>
+    <li>
+      <strong>The Pāḷi Tipiṭaka (VRI / ヴィパッサナー研究所)</strong>：<a href="https://www.tipitaka.org/" target="_blank" rel="noopener noreferrer">https://www.tipitaka.org/</a><br>
+      第六結集版（CSCD）の最も標準的な公式データベース。三蔵・註釈書・復註書をローマ字やビルマ文字など多様な文字体系に切り替えて閲覧・検索できます。
+    </li>
+    <li>
+      <strong>SuttaCentral（スッタセントラル）</strong>：<a href="https://suttacentral.net/?lang=en" target="_blank" rel="noopener noreferrer">https://suttacentral.net/?lang=en</a><br>
+      現代のパーリ語研究や多言語翻訳の対照に広く使われており、マハーサンギーティ（Mahāsaṅgīti）版と呼ばれる校訂済みの第六結集テキストをベースに、PTSのページ番号との対応も確認できます。
+    </li>
+    <li>
+      <strong>Tipitaka Pali</strong>：<a href="https://tipitaka.sutta.org/" target="_blank" rel="noopener noreferrer">https://tipitaka.sutta.org/</a><br>
+      第六結集版のテキストに対し、単語にカーソルを合わせるだけでパーリ語辞書（日・英など）の意味を即座に引ける検索・読解支援サイトです。
+    </li>
+  </ul>
+
+  <h3>2）PTS（パーリ聖典協会：Pali Text Society）版</h3>
+  <ul>
+    <li>
+      <strong>GRETIL (Göttingen Register of Electronic Texts in Indian Languages)</strong>：<a href="https://gretil.sub.uni-goettingen.de/gretil.html" target="_blank" rel="noopener noreferrer">https://gretil.sub.uni-goettingen.de/gretil.html</a><br>
+      ゲッティンゲン大学が運営する電子テキストアーカイブで、PTS版を底本としたローマ字表記のパーリ語聖典および註釈書のテキストデータ（ページ番号付き）が網羅的に公開されています。
+    </li>
+    <li>
+      <strong>Pali Text Society 公式サイト（アーカイブ）</strong>：<a href="https://palitextsociety.org/" target="_blank" rel="noopener noreferrer">https://palitextsociety.org/</a><br>
+      PTS自身の公式サイト内でも、著作権保護期間を満了した初期のPTS出版物（原典テキストや英訳のPDFなど）が無料ダウンロード向けに公開されています。
+    </li>
+    <li>
+      <strong>Digital Pali Reader (DPR)</strong>：<a href="https://www.digitalpalireader.online/_dprhtml/index.html" target="_blank" rel="noopener noreferrer">https://www.digitalpalireader.online/_dprhtml/index.html</a><br>
+      基本テキストは第六結集版ですが、本文中にPTS版の巻数・ページ番号（例：<code>M i 1</code> など）が細かく埋め込まれており、PTSの引用箇所を特定するデータベースとしても機能します。
+    </li>
+  </ul>
+
+  <h2 id="section2">2. 第六結集版とPTS版の具体的な4つの違い</h2>
+  <p>第六結集版（ビルマ版）とPTS（パーリ聖典協会）版の具体的な違いは以下の4点に整理できます。</p>
+
+  <h3>1）編纂の背景と校訂方針の違い</h3>
+  <ul>
+    <li>
+      <strong>第六結集版（Chaṭṭha Saṅgāyana / 1954–1956年）</strong>
+      <ul>
+        <li><strong>主体：</strong>ミャンマーを中心に、スリランカ・タイ・カンボジア・ラオスの上座部諸国から集まった約2,500人の比丘・長老たちによる宗教的・伝統的な結集。</li>
+        <li><strong>方針：</strong>ビルマ（ミャンマー）の写本伝統を軸としつつ、スリランカ版、タイ（シャム）版、そしてPTS版も照合して誤りを正しました。現在では誤植や脱漏が最も少ない標準的なテキスト（Mahāsaṅgīti版の底本）とされています。</li>
+      </ul>
+    </li>
+    <li>
+      <strong>PTS版（Pali Text Society / 1881年〜）</strong>
+      <ul>
+        <li><strong>主体：</strong>イギリスのリス・デイヴィッズらが設立した学術団体による、近代西洋文献学に基づく出版プロジェクト。</li>
+        <li><strong>方針：</strong>19世紀後半〜20世紀初頭に、当時入手可能だった限られた写本（主にシンハラ文字やビルマ文字の写本）をもとに、個々の研究者が分担して校訂しました。そのため、巻によって品質にばらつきがあり、初期の刊行分には誤植や誤読が少なくありません。</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>2）収録されているテキスト（聖典の範囲）の違い</h3>
+  <p>ビルマ伝統（第六結集版）とスリランカ・PTS伝統では、小部（Khuddakanikāya）に含まれる文献の扱いが一部異なります。</p>
+  <ul>
+    <li>
+      <strong>第六結集版にのみ含まれる文献（3点）</strong><br>
+      ビルマの伝統では、以下の3つの論書的なテキストも小部（三蔵）の一部として収録されています（PTS版では三蔵の外の「蔵外文献」として扱われます）。
+      <ol>
+        <li>『ミリンダ王の問い（Milindapañha）』</li>
+        <li>『ネッティパカラナ（Nettippakaraṇa / 指導論）』</li>
+        <li>『ペータコーパデーサ（Peṭakopadesa / 蔵釈）』</li>
+      </ol>
+    </li>
+    <li>
+      <strong>第六結集版では三蔵の外に置かれる注釈文献</strong><br>
+      『スッタニパータ』などの古層注釈である『義釈（Niddesa）』や『無礙解道（Paṭisambhidāmagga）』の扱い、また本生経（Jātaka）において「偈（詩節）のみを三蔵とし、散文の物語部分は注釈（アッタカター）として分離する」という区別が、第六結集版では厳格に徹底されています。
+    </li>
+  </ul>
+
+  <h3>3）省略表記（ペイヤラ / Peyyāla）の展開度合い</h3>
+  <p>パーリ経典には同じ定型句の繰り返しが非常に多く、写本では「〜（中略）〜（pe）」と省略されます。</p>
+  <ul>
+    <li><strong>PTS版：</strong>紙幅の都合や写本のままの表記により、定型句の省略（<code>...pe...</code>）が多く残されており、前後の文脈から自分で補って読む必要があります。</li>
+    <li><strong>第六結集版（特にデジタル化されたMahāsaṅgīti版）：</strong>読誦や検索の利便性を高めるため、省略されていた定型句が大幅に展開（復元）されています。</li>
+  </ul>
+
+  <h3>4）表記文字と参照番号（ページ数・段落番号）</h3>
+  <ul>
+    <li><strong>表記文字：</strong>PTS版は最初からローマ字（アルファベット）で出版されたため、世界中の学術研究で引用の基準（PTSページ番号）として使われてきました。第六結集版は元々ビルマ文字で出版されましたが、現在はデジタル化によりローマ字でも同じものが読めます。</li>
+    <li><strong>参照番号：</strong>学術論文などでは現在でも「PTS版の巻数・ページ数（例：<code>MN i 10</code>）」が標準的な参照番号として使われますが、SuttaCentralなどの現代のプラットフォームでは、第六結集版（Mahāsaṅgīti版）の段落・セグメント番号とPTSページ番号の両方が併記され、相互に参照できるようになっています。</li>
+  </ul>
+
+  <h2 id="section3">3. まとめ比較表</h2>
+  <table>
+    <tr>
+      <th>比較項目</th>
+      <th>第六結集版（ビルマ版）</th>
+      <th>PTS版（パーリ聖典協会版）</th>
+    </tr>
+    <tr>
+      <td><strong>編纂時期</strong></td>
+      <td>1954年〜1956年</td>
+      <td>1881年〜（順次刊行・改訂）</td>
+    </tr>
+    <tr>
+      <td><strong>編纂主体</strong></td>
+      <td>上座部仏教諸国の比丘団（共同校訂）</td>
+      <td>西洋の文献学者（個人・少人数校訂）</td>
+    </tr>
+    <tr>
+      <td><strong>原典の文字</strong></td>
+      <td>ビルマ文字（現在はローマ字化済み）</td>
+      <td>ローマ字</td>
+    </tr>
+    <tr>
+      <td><strong>テキストの精度</strong></td>
+      <td>非常に高い（誤植が極めて少ない）</td>
+      <td>巻により差がある（初期版に誤植あり）</td>
+    </tr>
+    <tr>
+      <td><strong>小部の収録範囲</strong></td>
+      <td>『ミリンダ王の問い』等3書を含む</td>
+      <td>『ミリンダ王の問い』等3書は蔵外扱い</td>
+    </tr>
+    <tr>
+      <td><strong>主な役割</strong></td>
+      <td>現代の標準底本（SuttaCentral等）</td>
+      <td>学術論文におけるページ参照の基準</td>
+    </tr>
+  </table>
+
+  <h2 id="section4">4. SuttaCentral の番号体系の解説</h2>
+  <p><strong>SuttaCentral</strong>は、パーリ語経典を中心とした初期仏教の原典や現代語訳を無料で公開しているオンラインの仏教文献プラットフォームです。Bhante Sujato（ビク・スジャト）師らが中心となって運営されており、学僧やボランティアの協力のもと、経典の閲覧・比較・翻訳の共有が進められています。</p>
+  <p>参考：<a href="https://suttacentral.net/numbering" target="_blank" rel="noopener noreferrer">Numbering — SuttaCentral（https://suttacentral.net/numbering）</a></p>
+
+  <h3>1）SuttaCentral 番号体系の主な特徴</h3>
+  <ul>
+    <li><strong>基本方針：</strong>URLをシンプルかつ安定したものにするためのプライマリ番号体系の考え方と、従来の番号体系と互換性を保ちつつ複数の参照体系を併記する方針をとっています。</li>
+    <li><strong>パーリ経典（SN・AN など）の扱い：</strong>SN や AN における Bhikkhu Bodhi 訳準拠の番号体系の採用と、版（PTS版やビルマ第六結集版など）によって番号がずれる箇所（例：<code>SN 36.26</code> 以降など）の調整・対応付けが行われています。</li>
+    <li><strong>セグメント番号（Segment numbering）：</strong>原文や翻訳を文・詩行などの単位（例：<code>dn1:10.1</code> のような形式）で細かく参照する仕組みです。</li>
+    <li><strong>漢訳・チベット訳・サンスクリットなどの扱い：</strong>大正新脩大蔵経（Taishō）の経番・行番号や、デルゲ版チベット大蔵経など、言語・文献ごとの参照基準も整備されています。</li>
+  </ul>
+
+  <h3>2）経蔵五部の略号一覧</h3>
+  <table>
+    <tr>
+      <th>略号</th>
+      <th>パーリ語原題</th>
+      <th>日本語訳名</th>
+      <th>相当する漢訳阿含</th>
+    </tr>
+    <tr>
+      <td><strong>DN</strong></td>
+      <td>Dīgha Nikāya</td>
+      <td>長部</td>
+      <td>長阿含経</td>
+    </tr>
+    <tr>
+      <td><strong>MN</strong></td>
+      <td>Majjhima Nikāya</td>
+      <td>中部</td>
+      <td>中阿含経</td>
+    </tr>
+    <tr>
+      <td><strong>SN</strong></td>
+      <td>Saṃyutta Nikāya</td>
+      <td>相応部</td>
+      <td>雑阿含経</td>
+    </tr>
+    <tr>
+      <td><strong>AN</strong></td>
+      <td>Aṅguttara Nikāya</td>
+      <td>増支部</td>
+      <td>増一阿含経</td>
+    </tr>
+    <tr>
+      <td><strong>KN</strong></td>
+      <td>Khuddaka Nikāya</td>
+      <td>小部</td>
+      <td>（独立した阿含としてはなし）</td>
+    </tr>
+  </table>
+
+  <h3>3）具体例：<code>SN 36</code> について</h3>
+  <p><code>SN 36</code> は、パーリ仏典『相応部（Saṃyutta Nikāya）』の第36番目の「相応（Saṃyutta＝テーマ別グループ）」である「受相応（Vedanāsaṃyutta）」を示す学術的・標準的な略号です。</p>
+
+  <h4>① 各要素の意味</h4>
+  <ul>
+    <li><strong>SN：</strong>Saṃyutta Nikāya（相応部）の頭文字をとった略号（パーリ仏典の他の部典では、長部は DN、中部は MN、増支部は AN、小部は KN などと略されます）。</li>
+    <li><strong>36：</strong>『相応部』全56相応のうち、36番目に配列されているグループであることを表します（第4篇「六処篇（Saḷāyatana-vagga）」に属す）。</li>
+  </ul>
+
+  <h4>② 経典番号（例：<code>SN 36.6</code>）との関係</h4>
+  <p>個別の経典を指定するときは、相応番号の後ろにピリオドと経番号をつけて表します。</p>
+  <ul>
+    <li><strong>SN 36</strong> ＝「受相応」というテーマ群全体（全31経）</li>
+    <li><strong>SN 36.6</strong> ＝「受相応」の第6経である『矢経（毒矢経／Sallasutta）』</li>
+  </ul>
+
+  <div class="note">
+    研究文献やデータベースによっては、PTS（Pali Text Society）版の巻・頁番号（例：<code>S IV 204</code> など）や、CSCD（ビルマ第六結集版）の番号体系と併記されることもあります。<code>SN 36.x</code> の形式は、巻数や版の違いに左右されず「どの相応の何番目の経か」を直感的に特定できる表記法です。
+  </div>
+
+  <footer>
+    <p>作成日: 2026年12月10日</p>
+  </footer>
+
+</body>
+</html>
